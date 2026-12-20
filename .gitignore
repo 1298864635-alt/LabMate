@@ -1,0 +1,16 @@
+# Executable files
+*.exe
+*.out
+
+# Object files
+*.o
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+
+# Build directory
+build/
