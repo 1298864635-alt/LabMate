@@ -1,0 +1,7 @@
+timestamp,event,state
+1000,LED,ON
+2000,LED,OFF
+hello,LED,ON
+4000,LED,OFF
+5000,LED,UNKNOWN
+6000,LED,ON
